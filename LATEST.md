@@ -1,46 +1,24 @@
-# New matches — 2026-12-03
+# New matches — 2026-12-04
 
-40 new postings (scanned 10603 listings).
+18 new postings (scanned 10651 listings).
 
 | Fit | Company | Title | Family | Location | Posted | Link |
 |---|---|---|---|---|---|---|
-| 10 | Capgemini | Junior Data & AI Engineer | Applied AI / FDE | NYC | Dec 02 | [Apply](https://careers.capgemini.com/job/New-York,-NY-Junior-Data-&-AI-Engineer-NY-10001/1462693533/?ats=successfactors) |
-| 10.0 | DataVisor | Data Scientist Entry Level - LLMs for Fraud Detection | Security / D&R | Mountain View, CA | Dec 02 | [Apply](https://apply.workable.com/datavisor-jobs/j/26662D53C4/apply) |
-| 10 | Boeing | Entry Level or Associate Procurement Agent-2 | Applied AI / FDE | USA - Tukwila, WA | Dec 02 | [Apply](https://zapply.jobs/l/d/workday-boeing-external-careers-JR2026527348?s=gh-new-grad-jobs-2027) |
-| 10 | Cencora | AI Engineer 1 - Applied/GenAI | Applied AI / FDE | Pennsylvania | Dec 02 | [Apply](https://myhrabc.wd5.myworkdayjobs.com/Global/job/Remote-Pennsylvania/Engineer-I--AI-Engineering--Applied-GenAI-_R2613668) |
-| 9.5 | Booz Allen Hamilton | Cybersecurity Firmware Engineer, Junior | Security / D&R | Rome, NY | Dec 03 | [Apply](https://zapply.jobs/l/d/workday-bah-bah-jobs-R0254601?s=gh-new-grad-jobs-2027) |
-| 9 | Talkdesk | Applied AI Engineer | Applied AI / FDE | Remote - USA | Dec 03 | [Apply](https://job-boards.greenhouse.io/talkdesk2/jobs/8400416) |
-| 9 | Blueprint Technologies | Customer Support Agent - (French Speaking) (Bench Team) | Applied AI / FDE | Bellevue, WA | Dec 03 | [Apply](https://zapply.jobs/l/d/greenhouse-bpcs-8440204?s=gh-new-grad-jobs-2027) |
-| 9 | OpenAI | Learning Specialist, Forward-Deployed Engineering | Applied AI / FDE | San Francisco | Dec 03 | [Apply](https://zapply.jobs/l/d/ashby-openai-6a54037b-0a71-497c-b665-a9c35a806a19?s=gh-new-grad-jobs-2027) |
-| 9 | Motional | Remote Vehicle Assistance Agent - Commercial | Applied AI / FDE | Las Vegas, Nevada, United States | Dec 02 | [Apply](https://zapply.jobs/l/d/greenhouse-motional-8222637003?s=gh-new-grad-jobs-2027) |
-| 9 | Diversified Services Network | Generative AI Engineer | Applied AI / FDE | Chillicothe, IL | Dec 02 | [Apply](https://apply.workable.com/dsn/j/3DCC791FCE/apply) |
-| 9 | Relativity | Advanced AI Engineer | Applied AI / FDE | Illinois, USA | Dec 02 | [Apply](https://kcura.wd1.myworkdayjobs.com/en-US/external_career_site/job/Illinois/Advanced-AI-Engineer_26-0536) |
-| 9 | KLA | Forward Deployed Engineer - AI Products & Communications | Applied AI / FDE | Ann Arbor, MI | Dec 01 | [Apply](https://kla.wd1.myworkdayjobs.com/en-US/annarbor/job/Ann-Arbor-MI/Forward-Deployed-Engineer---AI-Products---Communications_2643207-1) |
-| 9 | MSD | Specialist Agentic AI Product Engineer | Applied AI / FDE | New Jersey, USA +2 | Dec 01 | [Apply](https://msd.wd5.myworkdayjobs.com/en-US/searchjobs/job/USA---New-Jersey---Rahway/Specialist-Agentic-AI-Product-Engineer_R428198-1) |
-| 9 | Parsons | Technical Consultant (Owner's Agent Support) | Applied AI / FDE | Remote (Any Location), R189199 | ? | [Apply](https://zapply.jobs/l/d/workday-parsons-search-R189199?s=gh-new-grad-jobs-2027) |
-| 8.5 | Adobe | 2027 University Graduate - Machine Learning Engineer | ML / Data Science | San Jose | Dec 02 | [Apply](https://zapply.jobs/l/d/workday-adobe-external-experienced-R173575?s=gh-new-grad-jobs-2027) |
-| 8.5 | Gartner | Associate Data Scientist | ML / Data Science | Arlington, VA +3 | Dec 02 | [Apply](https://gartner.wd5.myworkdayjobs.com/en-US/ext/job/Arlington-VA/Associate-Data-Scientist_109825) |
-| 8.5 | Adobe | Machine Learning Engineer New Grad | ML / Data Science | San Jose, CA | Dec 02 | [Apply](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Research-Scientist-Engineer_R173575) |
-| 8 | State Street | Business Information Security Officer | Security / D&R | Quincy Massachusetts | Dec 02 | [Apply](https://zapply.jobs/l/d/workday-statestreet-global-R-793836?s=gh-new-grad-jobs-2027) |
-| 7.5 | Clipboard Health | Nurse Investigator | Fraud / Surveillance | U.S. (Remote) | Dec 03 | [Apply](https://zapply.jobs/l/d/ashby-clipboard-7c574ae1-3de5-4f44-b470-1e42ec74d12b?s=gh-new-grad-jobs-2027) |
-| 7.5 | Honeywell Aerospace | Software Engineer 1 | Software Engineering | Minneapolis, MN | Dec 02 | [Apply](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/129960) |
-| 7.5 | Esri | C++ Software Developer I - Raster Analysis | Software Engineering | Redlands, CA | Dec 02 | [Apply](https://zapply.jobs/l/d/greenhouse-esri-5312170007?s=gh-new-grad-jobs-2027) |
-| 7.5 | Comcast | Junior Backend Software Engineer (Python or PHP) - Chicago - ONSITE 2X Week | Software Engineering | IL - Chicago | Dec 02 | [Apply](https://zapply.jobs/l/d/workday-comcast-comcast-careers-R444436?s=gh-new-grad-jobs-2027) |
-| 7.5 | Garmin | Software Engineer 1 | Software Engineering | Olathe, KS | Dec 02 | [Apply](https://careers.garmin.com/jobs/23237?icims=1&lang=en-us) |
-| 7.5 | Nike | Software Engineer I | Software Engineering | Beaverton, Oregon | Dec 02 | [Apply](https://zapply.jobs/l/d/workday-nike-nke-R-97300?s=gh-new-grad-jobs-2027) |
-| 7.5 | RTX | Associate Software Engineer I – CDS / Engine System Software - Onsite | Software Engineering | CT-EAST HARTFORD-ETC | Dec 02 | [Apply](https://zapply.jobs/l/d/workday-globalhr-rec-rtx-ext-gateway-01884098?s=gh-new-grad-jobs-2027) |
-| 7.5 | Cotiviti | Associate Software Engineer | Software Engineering | Remote in USA | Dec 02 | [Apply](https://careers-cotiviti.icims.com/jobs/20757/job?mobile=true&needsRedirect=false) |
-| 7.5 | Riverside Research | Junior Software Engineer | Software Engineering | Beavercreek, OH | Dec 02 | [Apply](https://careers-riversideresearch.icims.com/jobs/4727/job?mobile=true&needsRedirect=false) |
-| 7.5 | General Dynamics Mission Systems | Software Engineer Entry Level | Software Engineering | Huntsville, AL | Dec 02 | [Apply](https://careers-gdms.icims.com/jobs/84313/job?mobile=true&needsRedirect=false) |
-| 7.5 | Northrop Grumman | Associate Software Engineer | Software Engineering | Palmdale, CA | Dec 02 | [Apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Palmdale/XMLNAME-2027-Associate-Software-Engineer_R10262843) |
-| 7.5 | Nike | Software Engineer 1 - CP&I | Software Engineering | Beaverton, OR | Dec 02 | [Apply](https://nike.wd1.myworkdayjobs.com/nke/job/Beaverton-Oregon/Software-Engineer-I_R-97300) |
-| 7.5 | Rivet Industries | Software Engineer New Grad - XR Team | Software Engineering | Bellevue, WA | Nov 29 | [Apply](https://jobs.ashbyhq.com/rivet/e596c753-ddba-473e-8109-3fd4f02750df/application?embed=true) |
-| 7 | American Bureau of Shipping | Data Scientist | ML / Data Science | Houston, TX | Dec 02 | [Apply](https://hbbq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/5091) |
-| 7 | Booz Allen | Data Scientist | ML / Data Science | Langley AFB, VA | Dec 02 | [Apply](https://bah.wd1.myworkdayjobs.com/en-US/bah_jobs/job/Langley-AFB-VA/Data-Scientist_R0254141-1) |
-| 7 | Northeastern University | Data Scientist | ML / Data Science | Boston, MA | Dec 02 | [Apply](https://northeastern.wd1.myworkdayjobs.com/en-US/careers/job/Boston-MA-Main-Campus/Data-Scientist_R143534-1) |
-| 7 | PayPal | Data Scientist | ML / Data Science | San Jose, CA +1 | Dec 02 | [Apply](https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/San-Jose-California-United-States-of-America/Data-Scientist_R0139301-1) |
-| 7 | PayPal | Data Scientist | ML / Data Science | Chicago, IL +2 | Dec 02 | [Apply](https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Chicago-Illinois-United-States-of-America/Data-Scientist_R0139174) |
-| 7 | Booz Allen | Data Scientist | ML / Data Science | Alexandria, VA | Dec 01 | [Apply](https://bah.wd1.myworkdayjobs.com/en-US/bah_jobs/job/Alexandria-VA/Data-Scientist_R0254405) |
-| 7 | DMA | Data Scientist | ML / Data Science | Fort Wayne, IN | Dec 01 | [Apply](https://dmainc.wd5.myworkdayjobs.com/en-US/dma/job/Fort-Wayne-IN/Data-Scientist_REQ811) |
-| 7 | PayPal | Data Scientist | ML / Data Science | Chicago, IL +1 | Dec 01 | [Apply](https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Chicago-Illinois-United-States-of-America/Data-Scientist_R0139171-1) |
-| 7 | Peraton | Data Scientist | ML / Data Science | Washington, DC | Dec 01 | [Apply](https://careers-peraton.icims.com/jobs/178504/data-scientist/job) |
+| 10 | NVIDIA | Applied AI Engineer, Hardware Infrastructure - New College Grad 2027 | Applied AI / FDE | US, CA, Santa Clara | Dec 03 | [Apply](https://zapply.jobs/l/d/workday-nvidia-nvidiaexternalcareersite-JR2030766?s=gh-new-grad-jobs-2027) |
+| 10 | NVIDIA | Applied AI Engineer New Grad - Hardware Infrastructure | Applied AI / FDE | United States | Dec 03 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Applied-AI-Engineer--Hardware-Infrastructure---New-College-Grad-2027_JR2030766) |
+| 9.5 | Handshake | AI Red Teamer, Cybersecurity (Remote) | AI Security | Remote (USA) | ? | [Apply](https://zapply.jobs/l/d/ashby-handshake-7f607c0b-291d-4c17-9897-6d8c5d35eb00?s=gh-new-grad-jobs-2027) |
+| 9 | Visionist | Applied AI Engineer | Applied AI / FDE | Columbia, MD | Dec 03 | [Apply](https://jobs.jobvite.com/visionist/job/ozWbBfw1?nl=1&nl=1&fr=false) |
+| 9 | Diversified Services Network | 1122378 Generative AI Engineer | Applied AI / FDE | Chillicothe, IL | Dec 03 | [Apply](https://apply.workable.com/dsn/j/3DCC791FCE/) |
+| 8 | Deutsche Bank | Information Security Specialist - Assistant Vice President | Security / D&R | Jacksonville, 5201 Gate Parkway | Dec 03 | [Apply](https://zapply.jobs/l/d/workday-db-dbwebsite-R0453085?s=gh-new-grad-jobs-2027) |
+| 8.0 | DataVisor | Data Scientist - Fraud Analytics | Fraud / Surveillance | Mountain View, CA | Dec 03 | [Apply](https://apply.workable.com/datavisor-jobs/j/FC5ABB4A50/) |
+| 7.5 | General Motors | Software Engineer AV HIL Platform and Services (Early Career) | Software Engineering | Sunnyvale, California, United... | Dec 04 | [Apply](https://zapply.jobs/l/d/workday-generalmotors-careers-gm-JR-202625139?s=gh-new-grad-jobs-2027) |
+| 7.5 | Twitch | Software Engineer I, Ads | Software Engineering | San Francisco, CA | Dec 04 | [Apply](https://zapply.jobs/l/d/greenhouse-twitch-8971865002?s=gh-new-grad-jobs-2027) |
+| 7.5 | SimVentions | Software Developer 1 | Software Engineering | Dahlgren, VA | Dec 04 | [Apply](https://simventions.jibeapply.com/jobs/1769?icims=1&lang=en-us) |
+| 7.5 | Visa | Software Engineer - Oracle ERP - Junior level | Software Engineering | Austin, TX | Dec 04 | [Apply](https://visa.wd5.myworkdayjobs.com/Visa/job/US---Austin-TX/SW-Engineer--Oracle-ERP_REF089448W) |
+| 7.5 | Relativity Space | Software Engineer I | Software Engineering | Long Beach, California, United... | Dec 03 | [Apply](https://zapply.jobs/l/d/greenhouse-relativity-8969954002?s=gh-new-grad-jobs-2027) |
+| 7.5 | Relativity Space | Software Engineer 1 | Software Engineering | Long Beach, CA | Dec 03 | [Apply](https://boards.greenhouse.io/relativity/jobs/8969954002) |
+| 7.5 | NVIDIA | C++ Software Engineer, Chip Design Tools - New College Grad 2027 | Software Engineering | US, CA, Santa Clara | Dec 03 | [Apply](https://zapply.jobs/l/d/workday-nvidia-nvidiaexternalcareersite-JR2027661?s=gh-new-grad-jobs-2027) |
+| 7.5 | CACI | Junior C# Software Engineer | Software Engineering | 1EW LEMOORE, CA | Dec 03 | [Apply](https://zapply.jobs/l/d/workday-caci-external-334764?s=gh-new-grad-jobs-2027) |
+| 7.5 | Western Governors University | Associate Software Engineer | Software Engineering | Salt Lake City, UT | Dec 03 | [Apply](https://wgu.wd5.myworkdayjobs.com/External/job/Salt-Lake-City-UT/Associate-Software-Engineer_JR-026780) |
+| 7.5 | NVIDIA | C++ Software Engineer New Grad - Chip Design Tools | Software Engineering | United States | Dec 03 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/C---Software-Engineer--Chip-Design-Tools---New-College-Grad-2027_JR2027661) |
+| 7 | PayPal | Machine Learning Engineer - Machine Learning Engineering | ML / Data Science | San Jose, CA | Dec 03 | [Apply](https://paypal.eightfold.ai/careers/job/274923791064) |
