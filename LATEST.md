@@ -1,24 +1,23 @@
-# New matches — 2026-12-04
+# New matches — 2026-12-05
 
-18 new postings (scanned 10651 listings).
+17 new postings (scanned 10635 listings).
 
 | Fit | Company | Title | Family | Location | Posted | Link |
 |---|---|---|---|---|---|---|
-| 10 | NVIDIA | Applied AI Engineer, Hardware Infrastructure - New College Grad 2027 | Applied AI / FDE | US, CA, Santa Clara | Dec 03 | [Apply](https://zapply.jobs/l/d/workday-nvidia-nvidiaexternalcareersite-JR2030766?s=gh-new-grad-jobs-2027) |
-| 10 | NVIDIA | Applied AI Engineer New Grad - Hardware Infrastructure | Applied AI / FDE | United States | Dec 03 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Applied-AI-Engineer--Hardware-Infrastructure---New-College-Grad-2027_JR2030766) |
-| 9.5 | Handshake | AI Red Teamer, Cybersecurity (Remote) | AI Security | Remote (USA) | ? | [Apply](https://zapply.jobs/l/d/ashby-handshake-7f607c0b-291d-4c17-9897-6d8c5d35eb00?s=gh-new-grad-jobs-2027) |
-| 9 | Visionist | Applied AI Engineer | Applied AI / FDE | Columbia, MD | Dec 03 | [Apply](https://jobs.jobvite.com/visionist/job/ozWbBfw1?nl=1&nl=1&fr=false) |
-| 9 | Diversified Services Network | 1122378 Generative AI Engineer | Applied AI / FDE | Chillicothe, IL | Dec 03 | [Apply](https://apply.workable.com/dsn/j/3DCC791FCE/) |
-| 8 | Deutsche Bank | Information Security Specialist - Assistant Vice President | Security / D&R | Jacksonville, 5201 Gate Parkway | Dec 03 | [Apply](https://zapply.jobs/l/d/workday-db-dbwebsite-R0453085?s=gh-new-grad-jobs-2027) |
-| 8.0 | DataVisor | Data Scientist - Fraud Analytics | Fraud / Surveillance | Mountain View, CA | Dec 03 | [Apply](https://apply.workable.com/datavisor-jobs/j/FC5ABB4A50/) |
-| 7.5 | General Motors | Software Engineer AV HIL Platform and Services (Early Career) | Software Engineering | Sunnyvale, California, United... | Dec 04 | [Apply](https://zapply.jobs/l/d/workday-generalmotors-careers-gm-JR-202625139?s=gh-new-grad-jobs-2027) |
-| 7.5 | Twitch | Software Engineer I, Ads | Software Engineering | San Francisco, CA | Dec 04 | [Apply](https://zapply.jobs/l/d/greenhouse-twitch-8971865002?s=gh-new-grad-jobs-2027) |
-| 7.5 | SimVentions | Software Developer 1 | Software Engineering | Dahlgren, VA | Dec 04 | [Apply](https://simventions.jibeapply.com/jobs/1769?icims=1&lang=en-us) |
-| 7.5 | Visa | Software Engineer - Oracle ERP - Junior level | Software Engineering | Austin, TX | Dec 04 | [Apply](https://visa.wd5.myworkdayjobs.com/Visa/job/US---Austin-TX/SW-Engineer--Oracle-ERP_REF089448W) |
-| 7.5 | Relativity Space | Software Engineer I | Software Engineering | Long Beach, California, United... | Dec 03 | [Apply](https://zapply.jobs/l/d/greenhouse-relativity-8969954002?s=gh-new-grad-jobs-2027) |
-| 7.5 | Relativity Space | Software Engineer 1 | Software Engineering | Long Beach, CA | Dec 03 | [Apply](https://boards.greenhouse.io/relativity/jobs/8969954002) |
-| 7.5 | NVIDIA | C++ Software Engineer, Chip Design Tools - New College Grad 2027 | Software Engineering | US, CA, Santa Clara | Dec 03 | [Apply](https://zapply.jobs/l/d/workday-nvidia-nvidiaexternalcareersite-JR2027661?s=gh-new-grad-jobs-2027) |
-| 7.5 | CACI | Junior C# Software Engineer | Software Engineering | 1EW LEMOORE, CA | Dec 03 | [Apply](https://zapply.jobs/l/d/workday-caci-external-334764?s=gh-new-grad-jobs-2027) |
-| 7.5 | Western Governors University | Associate Software Engineer | Software Engineering | Salt Lake City, UT | Dec 03 | [Apply](https://wgu.wd5.myworkdayjobs.com/External/job/Salt-Lake-City-UT/Associate-Software-Engineer_JR-026780) |
-| 7.5 | NVIDIA | C++ Software Engineer New Grad - Chip Design Tools | Software Engineering | United States | Dec 03 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/C---Software-Engineer--Chip-Design-Tools---New-College-Grad-2027_JR2027661) |
-| 7 | PayPal | Machine Learning Engineer - Machine Learning Engineering | ML / Data Science | San Jose, CA | Dec 03 | [Apply](https://paypal.eightfold.ai/careers/job/274923791064) |
+| 9 | Abaka AI | Researcher - Coding and Agents | Applied AI / FDE | Mountain View, CA | Dec 05 | [Apply](https://jobs.ashbyhq.com/abaka.ai/c14c69bb-f460-48fe-aeae-e30795059ec1/application?embed=true) |
+| 9 | Johns Hopkins Applied Physics Laboratory | AI Engineer | Applied AI / FDE | Laurel, MD | Dec 04 | [Apply](https://careers.jhuapl.edu/jobs/61276?icims=1&lang=en-us) |
+| 8.5 | Adobe | 2027 University Graduate - Machine Learning Engineer | ML / Data Science | San Jose, CA | Dec 03 | [Apply](https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Research-Scientist-Engineer_R173575) |
+| 8 | Lockheed Martin | Cyber Systems Security Engineering Stf - E4 | Security / D&R | Hanover, MD | Dec 04 | [Apply](https://zapply.jobs/l/d/eightfold-lockheedmartin-996476209259?s=gh-new-grad-jobs-2027) |
+| 8 | Lockheed Martin | Cyber Systems Security Engineering Stf - E4 | Security / D&R | Owego, NY | Dec 04 | [Apply](https://zapply.jobs/l/d/eightfold-lockheedmartin-996478264297?s=gh-new-grad-jobs-2027) |
+| 8 | Lockheed Martin | Classified Cyber Security Stf - E4 | Security / D&R | Fort Worth, TX | Dec 04 | [Apply](https://zapply.jobs/l/d/eightfold-lockheedmartin-996477843520?s=gh-new-grad-jobs-2027) |
+| 7.5 | RTX | HWIL Software Engineer I | Software Engineering | AZ-TUCSON | Dec 05 | [Apply](https://zapply.jobs/l/d/workday-globalhr-rec-rtx-ext-gateway-01874565?s=gh-new-grad-jobs-2027) |
+| 7.5 | Affirm | Software Engineer I, Backend | Software Engineering | Remote US | Dec 04 | [Apply](https://zapply.jobs/l/d/greenhouse-affirm-8222697003?s=gh-new-grad-jobs-2027) |
+| 7.5 | Affirm | Software Engineer 1 - Backend | Software Engineering | Remote in USA | Dec 04 | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8222697003) |
+| 7.5 | Applied Materials | Software Engineer New College Grad - BS/MS Degree (Santa Clara, CA) | Software Engineering | Santa Clara,CA | Dec 04 | [Apply](https://zapply.jobs/l/d/workday-amat-external-R2635328?s=gh-new-grad-jobs-2027) |
+| 7.5 | CACI | Early Career NASA Spacecraft Flight Software Development Engineer | Software Engineering | Houston, TX, US | Dec 04 | [Apply](https://zapply.jobs/l/d/workday-caci-external-335800?s=gh-new-grad-jobs-2027) |
+| 7.5 | Leidos | Junior Software Engineer | Software Engineering | 3325 Fort George G. Meade MD | Dec 04 | [Apply](https://zapply.jobs/l/d/workday-leidos-external-R-00198467?s=gh-new-grad-jobs-2027) |
+| 7.5 | Amentum | Construction Surveillance Technician (CST) | Fraud / Surveillance | OH-Dayton | Dec 04 | [Apply](https://zapply.jobs/l/d/workday-pae-amentum-careers-R0177151?s=gh-new-grad-jobs-2027) |
+| 7.5 | CACI | Early Career NASA Spacecraft Flight Software Development Engineer | Software Engineering | Houston, TX | Dec 04 | [Apply](https://caci.wd1.myworkdayjobs.com/external/job/Houston-TX-US/Early-Career-NASA-Spacecraft-Flight-Software-Development-Engineer_335800) |
+| 7.5 | Applied Materials | Software Engineer New Grad - BS/MS Degree | Software Engineering | Santa Clara, CA | Dec 04 | [Apply](https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Software-Engineer-New-College-Grad---BS-MS-Degree--Santa-Clara--CA-_R2635328-1) |
+| 7.5 | General Motors | Software Engineer AV HIL Platform and Services – Early Career | Software Engineering | Sunnyvale, CA | Dec 04 | [Apply](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Sunnyvale-California-United-States-of-America/Software-Engineer-AV-HIL-Platform-and-Services--Early-Career-_JR-202625139) |
+| 7.5 | Lockheed Martin | Software Engineer - Early Career | Software Engineering | Herndon, VA | Dec 03 | [Apply](https://zapply.jobs/l/d/eightfold-lockheedmartin-996478279706?s=gh-new-grad-jobs-2027) |
