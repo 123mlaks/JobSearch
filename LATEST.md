@@ -1,23 +1,16 @@
-# New matches — 2026-12-05
+# New matches — 2026-12-06
 
-17 new postings (scanned 10635 listings).
+10 new postings (scanned 10600 listings).
 
 | Fit | Company | Title | Family | Location | Posted | Link |
 |---|---|---|---|---|---|---|
-| 9 | Abaka AI | Researcher - Coding and Agents | Applied AI / FDE | Mountain View, CA | Dec 05 | [Apply](https://jobs.ashbyhq.com/abaka.ai/c14c69bb-f460-48fe-aeae-e30795059ec1/application?embed=true) |
-| 9 | Johns Hopkins Applied Physics Laboratory | AI Engineer | Applied AI / FDE | Laurel, MD | Dec 04 | [Apply](https://careers.jhuapl.edu/jobs/61276?icims=1&lang=en-us) |
-| 8.5 | Adobe | 2027 University Graduate - Machine Learning Engineer | ML / Data Science | San Jose, CA | Dec 03 | [Apply](https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Research-Scientist-Engineer_R173575) |
-| 8 | Lockheed Martin | Cyber Systems Security Engineering Stf - E4 | Security / D&R | Hanover, MD | Dec 04 | [Apply](https://zapply.jobs/l/d/eightfold-lockheedmartin-996476209259?s=gh-new-grad-jobs-2027) |
-| 8 | Lockheed Martin | Cyber Systems Security Engineering Stf - E4 | Security / D&R | Owego, NY | Dec 04 | [Apply](https://zapply.jobs/l/d/eightfold-lockheedmartin-996478264297?s=gh-new-grad-jobs-2027) |
-| 8 | Lockheed Martin | Classified Cyber Security Stf - E4 | Security / D&R | Fort Worth, TX | Dec 04 | [Apply](https://zapply.jobs/l/d/eightfold-lockheedmartin-996477843520?s=gh-new-grad-jobs-2027) |
-| 7.5 | RTX | HWIL Software Engineer I | Software Engineering | AZ-TUCSON | Dec 05 | [Apply](https://zapply.jobs/l/d/workday-globalhr-rec-rtx-ext-gateway-01874565?s=gh-new-grad-jobs-2027) |
-| 7.5 | Affirm | Software Engineer I, Backend | Software Engineering | Remote US | Dec 04 | [Apply](https://zapply.jobs/l/d/greenhouse-affirm-8222697003?s=gh-new-grad-jobs-2027) |
-| 7.5 | Affirm | Software Engineer 1 - Backend | Software Engineering | Remote in USA | Dec 04 | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8222697003) |
-| 7.5 | Applied Materials | Software Engineer New College Grad - BS/MS Degree (Santa Clara, CA) | Software Engineering | Santa Clara,CA | Dec 04 | [Apply](https://zapply.jobs/l/d/workday-amat-external-R2635328?s=gh-new-grad-jobs-2027) |
-| 7.5 | CACI | Early Career NASA Spacecraft Flight Software Development Engineer | Software Engineering | Houston, TX, US | Dec 04 | [Apply](https://zapply.jobs/l/d/workday-caci-external-335800?s=gh-new-grad-jobs-2027) |
-| 7.5 | Leidos | Junior Software Engineer | Software Engineering | 3325 Fort George G. Meade MD | Dec 04 | [Apply](https://zapply.jobs/l/d/workday-leidos-external-R-00198467?s=gh-new-grad-jobs-2027) |
-| 7.5 | Amentum | Construction Surveillance Technician (CST) | Fraud / Surveillance | OH-Dayton | Dec 04 | [Apply](https://zapply.jobs/l/d/workday-pae-amentum-careers-R0177151?s=gh-new-grad-jobs-2027) |
-| 7.5 | CACI | Early Career NASA Spacecraft Flight Software Development Engineer | Software Engineering | Houston, TX | Dec 04 | [Apply](https://caci.wd1.myworkdayjobs.com/external/job/Houston-TX-US/Early-Career-NASA-Spacecraft-Flight-Software-Development-Engineer_335800) |
-| 7.5 | Applied Materials | Software Engineer New Grad - BS/MS Degree | Software Engineering | Santa Clara, CA | Dec 04 | [Apply](https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Software-Engineer-New-College-Grad---BS-MS-Degree--Santa-Clara--CA-_R2635328-1) |
-| 7.5 | General Motors | Software Engineer AV HIL Platform and Services – Early Career | Software Engineering | Sunnyvale, CA | Dec 04 | [Apply](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Sunnyvale-California-United-States-of-America/Software-Engineer-AV-HIL-Platform-and-Services--Early-Career-_JR-202625139) |
-| 7.5 | Lockheed Martin | Software Engineer - Early Career | Software Engineering | Herndon, VA | Dec 03 | [Apply](https://zapply.jobs/l/d/eightfold-lockheedmartin-996478279706?s=gh-new-grad-jobs-2027) |
+| 10 | NVIDIA | Applied AI Engineer - Hardware Infrastructure - New College Grad 2027 | Applied AI / FDE | Santa Clara, CA | Dec 04 | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Applied-AI-Engineer--Hardware-Infrastructure---New-College-Grad-2027_JR2030766) |
+| 9.5 | Saalex Solutions | Cybersecurity Engineer I | Security / D&R | Tidewater, Virginia | ? | [Apply](https://zapply.jobs/l/d/workable-saalex-7EC6013170?s=gh-new-grad-jobs-2027) |
+| 9 | Capital One | Applied Researcher 5 (AI Foundations, LLM Core and Agentic AI) | Applied AI / FDE | San Jose, CA | Dec 02 | [Apply](https://zapply.jobs/l/d/workday-capitalone-capital-one-R1006783?s=gh-new-grad-jobs-2027) |
+| 8 | Boeing | Cybersecurity - Information System Security Officer (ISSO) | Security / D&R | USA - Tukwila, WA | Dec 04 | [Apply](https://zapply.jobs/l/d/workday-boeing-external-careers-JR2026527166?s=gh-new-grad-jobs-2027) |
+| 8 | Boeing | Cybersecurity – Information System Security Officer (ISSO) | Security / D&R | USA - Huntsville, AL | Dec 04 | [Apply](https://zapply.jobs/l/d/workday-boeing-external-careers-JR2026530671?s=gh-new-grad-jobs-2027) |
+| 8 | Thomson Reuters | Assistant General Counsel, Cybersecurity & Privacy | Security / D&R | Ann Arbor, Michigan | Dec 04 | [Apply](https://zapply.jobs/l/d/workday-thomsonreuters-external-career-site-JREQ205968?s=gh-new-grad-jobs-2027) |
+| 8 | The Travelers Companies | Technical Product Owner (IAM - Cybersecurity) | Security / D&R | GA Atlanta | Dec 03 | [Apply](https://zapply.jobs/l/d/workday-travelers-external-R-52096?s=gh-new-grad-jobs-2027) |
+| 8 | Leland | Cybersecurity Coach | Security / D&R | Remote - USA | ? | [Apply](https://zapply.jobs/l/d/ashby-leland-bb9e0dca-a9aa-48eb-b09c-936ea70facd3?s=gh-new-grad-jobs-2027) |
+| 7 | KLAS Research | Data Scientist | ML / Data Science | Pleasant Grove, UT | Dec 06 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a670083c-06c1-4384-81c6-516aa161864a&jobId=600667) |
+| 7 | ClearOne Advantage | Data Scientist | ML / Data Science | Phoenix, AZ | Dec 05 | [Apply](https://clearoneadvantage.breezy.hr/p/abff38990f25-data-scientist) |
