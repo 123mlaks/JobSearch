@@ -1,23 +1,20 @@
 # New matches — 2026-12-08
 
-17 new postings (scanned 10616 listings).
+14 new postings (scanned 10622 listings).
 
 | Fit | Company | Title | Family | Location | Posted | Link |
 |---|---|---|---|---|---|---|
-| 10 | Boeing | Entry Level or Associate Procurement Agent | Applied AI / FDE | Tukwila, WA | Dec 08 | [Apply](https://zapply.jobs/l/d/workday-boeing-external-careers-JR2026530934?s=gh-new-grad-jobs-2027) |
-| 9.0 | Elevance Health | Medical Investigations Analyst I | Fraud / Surveillance | VA ROANOKE 602 S JEFFERSON ST | Dec 08 | [Apply](https://zapply.jobs/l/d/workday-elevancehealth-ant-JR208729?s=gh-new-grad-jobs-2027) |
-| 9.0 | Becton Dickinson | Analyst I, Complaint Investigation | Fraud / Surveillance | USA GA - Covington BMD | Dec 08 | [Apply](https://zapply.jobs/l/d/workday-bdx-external-career-site-usa-R-561180?s=gh-new-grad-jobs-2027) |
-| 9 | MassMutual Ascend | AI Engineer | Applied AI / FDE | Boston, MA, Springfield, MA, NYC | Dec 07 | [Apply](https://massmutual.wd1.myworkdayjobs.com/MMCareers/job/Springfield-MA/AI-Engineer-Associate_R20724) |
-| 8.5 | Machina Cognita Technologies | Junior Machine Learning Engineer | ML / Data Science | Carlsbad, CA | Dec 07 | [Apply](https://jobs.ashbyhq.com/machinacognita/d1eb1bee-f888-4af2-8933-e4425ee6556d/application?embed=true) |
-| 8 | Anthropic | Platform Security Engineering — Robotics Security Researcher | Security / D&R | San Francisco, CA | Dec 07 | [Apply](https://zapply.jobs/l/d/greenhouse-anthropic-5502405008?s=gh-new-grad-jobs-2027) |
-| 8 | Leidos | Cyber Security GRC Consultant | Security / D&R | 2 Locations | Dec 03 | [Apply](https://zapply.jobs/l/d/workday-leidos-external-R-00198064?s=gh-new-grad-jobs-2027) |
-| 7.5 | General Motors | Software Engineer, AV Data Collection - Early Career | Software Engineering | Sunnyvale, California, United... | Dec 08 | [Apply](https://zapply.jobs/l/d/workday-generalmotors-careers-gm-JR-202618529?s=gh-new-grad-jobs-2027) |
-| 7.5 | Built Technologies | Software Engineer 1 - Internal Tooling | Software Engineering | Nashville, TN | Dec 07 | [Apply](https://job-boards.greenhouse.io/getbuilt/jobs/4761399005) |
-| 7.5 | CACI | Early Career NASA Spacecraft Data Services Web Software Developer | Software Engineering | Houston, TX, US | Dec 07 | [Apply](https://zapply.jobs/l/d/workday-caci-external-335816?s=gh-new-grad-jobs-2027) |
-| 7.5 | RTX | Software Engineer I (Onsite) | Software Engineering | VA-STERLING | Dec 07 | [Apply](https://zapply.jobs/l/d/workday-globalhr-rec-rtx-ext-gateway-01892376?s=gh-new-grad-jobs-2027) |
-| 7.5 | Northrop Grumman | Associate Simulation Software Engineer / Simulation Software Engineer | Software Engineering | Dulles, VA | Dec 07 | [Apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Virginia-Dulles/Associate-Simulation-Software-Engineer---Simulation-Software-Engineer_R10263121) |
-| 7.5 | CACI | Early Career Spacecraft Data Services Web Software Developer | Software Engineering | Houston, TX | Dec 07 | [Apply](https://caci.wd1.myworkdayjobs.com/external/job/Houston-TX-US/Early-Career-NASA-Spacecraft-Data-Services-Web-Software-Developer_335816) |
-| 7.5 | Machina Cognita Technologies | Junior Software Engineer | Software Engineering | Carlsbad, CA | Dec 07 | [Apply](https://jobs.ashbyhq.com/machinacognita/f34f48b7-9890-4426-878f-5ee92e8dc119/application?embed=true) |
-| 7.5 | Machina Cognita Technologies | Junior Software Engineer | Software Engineering | Northern Virginia, VA | Dec 07 | [Apply](https://jobs.ashbyhq.com/machinacognita/b4cce243-31a6-425e-9bda-abe650630e24/application?embed=true) |
-| 7.5 | Machina Cognita Technologies | Junior Software Engineer | Software Engineering | Lafayette, IN | Dec 07 | [Apply](https://jobs.ashbyhq.com/machinacognita/cc6c1d20-11a1-4142-b8c2-1b513b7119e6/application?embed=true) |
-| 7 | WSP | Data Scientist - Data Science | ML / Data Science | SF | Dec 07 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100692) |
+| 10 | Finastra | Associate AI Engineer | Applied AI / FDE | Atlanta, GA | Dec 08 | [Apply](https://finastra.wd3.myworkdayjobs.com/FINC/job/Atlanta/Associate-AI-Engineer_REQ1226_0038595) |
+| 9.5 | tenableinc | Associate Pre-Sales Engineer - Cybersecurity | Security / D&R | US - Remote | Dec 08 | [Apply](https://job-boards.greenhouse.io/tenableinc/jobs/5504997008) |
+| 9.0 | USAA | Quantitative Risk Analyst I – Strategic Finance Analyst | Fraud / Surveillance | San Antonio | Dec 08 | [Apply](https://zapply.jobs/l/d/workday-usaa-usaajobswd-R0122980?s=gh-new-grad-jobs-2027) |
+| 9.0 | USAA | Bank Credit Risk Analyst I - Retail Banking | Fraud / Surveillance | San Antonio | Dec 08 | [Apply](https://zapply.jobs/l/d/workday-usaa-usaajobswd-R0122102?s=gh-new-grad-jobs-2027) |
+| 9.0 | Wells Fargo | Fraud & Claims Operations Associate | Fraud / Surveillance | CHARLOTTE, NC | Dec 08 | [Apply](https://zapply.jobs/l/d/workday-wf-wellsfargojobs-R-590569?s=gh-new-grad-jobs-2027) |
+| 8.5 | Persona AI | Engineer I, Machine Learning | ML / Data Science | Houston, TX | Dec 08 | [Apply](https://zapply.jobs/l/d/ashby-persona.ai-1835440e-bd08-4c06-a0f5-4865017c7376?s=gh-new-grad-jobs-2027) |
+| 7.5 | Motorola Solutions | Entry level software engineer | Software Engineering | Schaumburg, IL, More... | Dec 08 | [Apply](https://zapply.jobs/l/d/workday-motorolasolutions-careers-R70668?s=gh-new-grad-jobs-2027) |
+| 7.5 | RTX | Software Engineer I, Mission Systems (Onsite) | Software Engineering | CA-FULLERTON | Dec 08 | [Apply](https://zapply.jobs/l/d/workday-globalhr-rec-rtx-ext-gateway-01893685?s=gh-new-grad-jobs-2027) |
+| 7.5 | ION Group | Software Developer - 2027 Leadership Development Program | Software Engineering | Houston, TX | Dec 08 | [Apply](https://jobs.lever.co/ion/3ce4e48e-ad33-4492-8109-25b34f34ee41/apply) |
+| 7.5 | Dell Technologies | Software Engineer 1 | Software Engineering | Hopkinton, MA | Dec 08 | [Apply](https://iawmqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers/job/297772) |
+| 7.5 | Grant PUD | Software Developer Engineer 1 | Software Engineering | Ephrata, WA | Dec 08 | [Apply](https://recruiting2.ultipro.com/PUB1006PUBL/JobBoard/ab2dad24-7911-4792-a444-fc8e7f128834/OpportunityDetail?opportunityId=862c32fa-32ef-4785-b454-0bd70a996338) |
+| 7.5 | Nike | Software Engineer 1 | Software Engineering | Beaverton, OR | Dec 08 | [Apply](https://nike.wd1.myworkdayjobs.com/nke/job/Beaverton-Oregon/Software-Engineer-I_R-97294) |
+| 7.5 | DHI Group | Associate Software Engineer | Software Engineering | Des Moines, IA, Remote in USA, Denver, C | Dec 07 | [Apply](https://job-boards.greenhouse.io/dhigroupinc/jobs/8227807003) |
+| 7 | Apple | Privacy-Preserving Machine Learning Researcher | ML / Data Science | Chicago | Dec 08 | [Apply](https://zapply.jobs/l/d/apple-200698329?s=gh-new-grad-jobs-2027) |
