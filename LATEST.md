@@ -1,10 +1,13 @@
-# New matches — 2026-12-13
+# New matches — 2026-12-14
 
-4 new postings (scanned 10720 listings).
+7 new postings (scanned 10680 listings).
 
 | Fit | Company | Title | Family | Location | Posted | Link |
 |---|---|---|---|---|---|---|
-| 10 | Fidelity Investments | Associate – Transfer Agent Operations | Applied AI / FDE | Smithfield, RI | Dec 12 | [Apply](https://zapply.jobs/l/d/workday-fmr-fidelitycareers-2139835?s=gh-new-grad-jobs-2027) |
-| 9.5 | Astreya | Incident Response Analyst I | Security / D&R | Austin, TX | Dec 12 | [Apply](https://zapply.jobs/l/d/workday-astreya-life-at-astreya-opportunities-R0018702?s=gh-new-grad-jobs-2027) |
-| 8.5 | Leidos | Junior AI/ML Engineer | ML / Data Science | Chantilly, VA | Dec 12 | [Apply](https://zapply.jobs/l/d/workday-leidos-external-R-00198838?s=gh-new-grad-jobs-2027) |
-| 8.5 | Cotiviti | Data Scientist I - AI/ML | ML / Data Science | Remote - USA | Dec 12 | [Apply](https://careers-cotiviti.icims.com/jobs/24250/data-scientist-i---ai-ml/job) |
+| 10 | Terac | SMB Hiring Managers: Evaluating AI Agents for Junior Roles | Applied AI / FDE | USA | Dec 13 | [Apply](https://jobs.ashbyhq.com/terac/ee72dafc-2a6c-44be-a29d-0372d89d6e2d) |
+| 9.5 | JPMorgan Chase | Security Operations Associate | Security / D&R | Seattle, WA, United States | Dec 13 | [Apply](https://zapply.jobs/l/d/oracle-jpmorgan-chase-210813713?s=gh-new-grad-jobs-2027) |
+| 9 | CACI | AI Engineer | Applied AI / FDE | Reston, VA | Dec 12 | [Apply](https://caci.wd1.myworkdayjobs.com/en-US/external/job/Reston-VA-US/AI-Engineer_336038) |
+| 9 | Pfizer | Translational AI Engineer | Applied AI / FDE | Massachusetts, USA | Dec 12 | [Apply](https://pfizer.wd1.myworkdayjobs.com/en-US/pfizercareers/job/United-States---Massachusetts---Cambridge/Translational-AI-Engineer_4962398-1) |
+| 8.5 | Trinzic | Entry-Level Research Engineer - AI/ML Assurance | ML / Data Science | Moffett Field, California | Dec 12 | [Apply](https://zapply.jobs/l/d/workday-trinzic-trinzic-careers-R3002210?s=gh-new-grad-jobs-2027) |
+| 8 | Johnson Controls | ACE Technical Sales - Fire Detection (Southeast) | Security / D&R | Milwaukee-Wisconsin-United... | Dec 12 | [Apply](https://zapply.jobs/l/d/workday-jci-jci-WD30279390?s=gh-new-grad-jobs-2027) |
+| 7.5 | Trinzic | Entry Level Software Engineer - Flight Software and Computer Vision | Software Engineering | Moffett Field, California | Dec 12 | [Apply](https://zapply.jobs/l/d/workday-trinzic-trinzic-careers-R3002155?s=gh-new-grad-jobs-2027) |
