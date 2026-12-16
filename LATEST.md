@@ -1,23 +1,40 @@
-# New matches — 2026-12-15
+# New matches — 2026-12-16
 
-17 new postings (scanned 10688 listings).
+34 new postings (scanned 10741 listings).
 
 | Fit | Company | Title | Family | Location | Posted | Link |
 |---|---|---|---|---|---|---|
-| 9.5 | Amentum | Junior Naval Systems Security Engineer | Security / D&R | VA-Dahlgren | Dec 15 | [Apply](https://zapply.jobs/l/d/workday-pae-amentum-careers-R0178100?s=gh-new-grad-jobs-2027) |
-| 9 | Allstate | NG Direct Sales Agent Specialist | Applied AI / FDE | Naples 2428 Ngr | Dec 15 | [Apply](https://zapply.jobs/l/d/workday-allstate-allstate-careers-R38062?s=gh-new-grad-jobs-2027) |
-| 9 | Ryan | Full Stack AI Engineer | Applied AI / FDE | Washington, Houston, TX, Plano, TX, Atla | Dec 14 | [Apply](https://ryan.wd1.myworkdayjobs.com/RyanCareers/job/Plano/Full-Stack-AI-Engineer_R0019979-1) |
-| 9 | eClerx | AI Engineer | Applied AI / FDE | NYC | Dec 14 | [Apply](https://fa-ewji-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/86124) |
-| 8.5 | LabCorp | Associate Data Scientist | ML / Data Science | Remote in USA | Dec 14 | [Apply](https://labcorp.wd1.myworkdayjobs.com/external/job/USA---Remote---Michigan---Eastern-Time/Associate-Data-Scientist_2642402) |
-| 8 | Lockheed Martin | Classified Cyber Security Asc - E1 | Security / D&R | Camden, AR | Dec 14 | [Apply](https://zapply.jobs/l/d/eightfold-lockheedmartin-996478267632?s=gh-new-grad-jobs-2027) |
-| 8 | Voyager Technologies | IT & Cybersecurity Business Process Administrator | Security / D&R | Remote - United States | Dec 10 | [Apply](https://zapply.jobs/l/d/greenhouse-voyagertechnologiesinc-4541043009?s=gh-new-grad-jobs-2027) |
-| 8 | SAIC | Cybersecurity Assessor | Security / D&R | Oklahoma City, OK, United States | Dec 08 | [Apply](https://zapply.jobs/l/d/oracle-saic-2619663?s=gh-new-grad-jobs-2027) |
-| 7.5 | Celestica | Software Engineer Graduate Development Program - Software | Software Engineering | Austin, TX | Dec 15 | [Apply](https://careers.celestica.com/job/Austin-Engineer,-Software-Graduate-Development-Program-TX-73301/1458031533/?ats=successfactors) |
-| 7.5 | Capgemini | Junior AI-Native Software Engineer | Software Engineering | NYC, Atlanta, GA | Dec 15 | [Apply](https://careers.capgemini.com/job/New-York-Junior-AI-Native-Software-Engineer/1466031033/?ats=successfactors) |
-| 7.5 | Coats | Embedded Software Engineer 1 | Software Engineering | La Vergne, TN | Dec 14 | [Apply](https://coatscompany.applytojob.com/apply/xmIXUT9gOS/Embedded-Software-Engineer-I) |
-| 7.5 | NetJets | Software Engineer - Associate - Njus | Software Engineering | Columbus, OH | Dec 14 | [Apply](https://netjets.jobs.hr.cloud.sap/us/job/Columbus-Software-Engineer,-Associate-(NJUS)-OH-43219/1438403200/?ats=successfactors) |
-| 7.5 | Johns Hopkins Applied Physics Laboratory | Quantum Software Engineer New Grad | Software Engineering | Laurel, MD | Dec 14 | [Apply](https://careers.jhuapl.edu/jobs/61484?icims=1&lang=en-us) |
-| 7.5 | Rocket Companies | Software Engineer 1 | Software Engineering | Detroit, MI | Dec 14 | [Apply](https://quickenloans.wd5.myworkdayjobs.com/rocket_careers/job/Detroit-MI/Software-Engineer-I_R-083858) |
-| 7.5 | Edgehog Trading | Graduate Software Engineer | Software Engineering | Chicago, IL | ? | [Apply](https://zapply.jobs/l/d/rippling-edgehog-trading-0d6b0e5c-be84-4324-8ee3-b875504e01d8?s=gh-new-grad-jobs-2027) |
-| 7 | Lockheed Martin | Forge A/AI Machine Learning Engineering Stf | ML / Data Science | Orlando, FL | Dec 14 | [Apply](https://zapply.jobs/l/d/eightfold-lockheedmartin-996478493623?s=gh-new-grad-jobs-2027) |
-| 7 | January | Applied Scientist - Machine Learning | ML / Data Science | NYC | Dec 14 | [Apply](https://jobs.ashbyhq.com/january/26901465-0cd7-4d2d-a201-318b46037c90/application?embed=true) |
+| 10 | Provectus | Junior AI Engineer | Applied AI / FDE | New York City, NY +2 | Dec 16 | [Apply](https://jobs.lever.co/provectus/0ace7e70-b83d-44e1-b895-b9176662fbf2) |
+| 10 | Conagra Brands | Associate Automation & AI Engineer | Applied AI / FDE | Omaha, NE | Dec 15 | [Apply](https://conagrabrands.wd1.myworkdayjobs.com/en-US/careers_us/job/Omaha-Nebraska/Associate-Automation---AI-Engineer_Req-041581-1) |
+| 9.5 | Amentum | Cyber Security Engineer I | Security / D&R | CO Grand Junction | Dec 15 | [Apply](https://zapply.jobs/l/d/workday-pae-amentum-careers-R0177625?s=gh-new-grad-jobs-2027) |
+| 9 | Southwest Airlines | Operations Agent - GSP (Part-Time) | Applied AI / FDE | Greenville, SC | Dec 16 | [Apply](https://zapply.jobs/l/d/workday-swa-external-R-2026-75472?s=gh-new-grad-jobs-2027) |
+| 9 | SWBC | Property Tax Agent | Applied AI / FDE | San Antonio, TX | Dec 16 | [Apply](https://zapply.jobs/l/d/workday-swbc-swbccareers-R0015916?s=gh-new-grad-jobs-2027) |
+| 9 | DMA | AI Solutions Engineer | Applied AI / FDE | Fort Wayne, IN +1 | Dec 15 | [Apply](https://dmainc.wd5.myworkdayjobs.com/en-US/dma/job/Fort-Wayne-IN/AI-Solutions-Engineer_REQ826) |
+| 9 | Allied Universal | Security Training and Support Supervisor AI Company | AI Security | New York City, NY | Dec 14 | [Apply](https://corporatecareers-aus.icims.com/jobs/1775875/security-training-and-support-supervisor-ai-company/job) |
+| 8.5 | Roblox | \[2027\] Machine Learning Engineer, Early Career | ML / Data Science | San Mateo, CA, United States | Dec 15 | [Apply](https://zapply.jobs/l/d/greenhouse-roblox-8486186?s=gh-new-grad-jobs-2027) |
+| 8.5 | Roblox | Machine Learning Engineer – Early Career | ML / Data Science | San Mateo, CA | Dec 15 | [Apply](https://careers.roblox.com/jobs/8486186?gh_jid=8486186) |
+| 8.5 | Actfore | Junior Data Scientist | ML / Data Science | Reston, VA | Dec 15 | [Apply](https://actfore.bamboohr.com/careers/58/) |
+| 8.5 | Labcorp | Associate Data Scientist | ML / Data Science | Remote - USA +2 | Dec 15 | [Apply](https://labcorp.wd1.myworkdayjobs.com/en-US/external/job/USA---Remote---Michigan---Eastern-Time/Associate-Data-Scientist_2642402) |
+| 8 | HP Inc | Business Information Security Officer | Security / D&R | Spring Texas United States | Dec 16 | [Apply](https://zapply.jobs/l/d/workday-hp-externalcareersite-3172187?s=gh-new-grad-jobs-2027) |
+| 8 | Booz Allen Hamilton | Information Security Risk Specialist | Security / D&R | Keyport, WA | Dec 16 | [Apply](https://zapply.jobs/l/d/workday-bah-bah-jobs-R0255314?s=gh-new-grad-jobs-2027) |
+| 8 | Jabil | Vulnerability Management Specialist | Security / D&R | Remote - USA | Dec 16 | [Apply](https://zapply.jobs/l/d/workday-jabil-jabil-careers-J2475547?s=gh-new-grad-jobs-2027) |
+| 8 | Lockheed Martin | Cyber Systems Security Engineering Stf - Level 4 | Security / D&R | Colorado Springs, CO | Dec 15 | [Apply](https://zapply.jobs/l/d/eightfold-lockheedmartin-996478380378?s=gh-new-grad-jobs-2027) |
+| 8 | Lockheed Martin | Cyber Systems Security Engineering Stf | Security / D&R | King of Prussia, PA | Dec 15 | [Apply](https://zapply.jobs/l/d/eightfold-lockheedmartin-996477211121?s=gh-new-grad-jobs-2027) |
+| 8 | Lockheed Martin | Classified Cyber Security - E2 | Security / D&R | Grand Prairie, TX | Dec 15 | [Apply](https://zapply.jobs/l/d/eightfold-lockheedmartin-996478490814?s=gh-new-grad-jobs-2027) |
+| 7.5 | NVIDIA | Systems Software Engineer - New College Grad 2026 | Software Engineering | US, OR, Hillsboro | Dec 16 | [Apply](https://zapply.jobs/l/d/workday-nvidia-nvidiaexternalcareersite-JR2017083?s=gh-new-grad-jobs-2027) |
+| 7.5 | Trinzic | Junior Software Engineer | Software Engineering | Beavercreek, Ohio | Dec 16 | [Apply](https://zapply.jobs/l/d/workday-trinzic-trinzic-careers-R3002261?s=gh-new-grad-jobs-2027) |
+| 7.5 | Booz Allen Hamilton | Quantum Software Developer, Junior | Software Engineering | Washington, DC | Dec 16 | [Apply](https://zapply.jobs/l/d/workday-bah-bah-jobs-R0255132?s=gh-new-grad-jobs-2027) |
+| 7.5 | Shield AI | Junior 3D Graphics Software Engineer - KS | Software Engineering | Overland Park, KS, US | Dec 15 | [Apply](https://zapply.jobs/l/d/ashby-shield-bc09cfab-c16d-4996-9a75-f61a509f077a?s=gh-new-grad-jobs-2027) |
+| 7.5 | Roblox | \[2027\] Engine Software Engineer, Early Career | Software Engineering | San Mateo, CA, United States | Dec 15 | [Apply](https://zapply.jobs/l/d/greenhouse-roblox-8435831?s=gh-new-grad-jobs-2027) |
+| 7.5 | Roblox | \[2027\] Frontend Software Engineer, Early Career | Software Engineering | San Mateo, CA, United States | Dec 15 | [Apply](https://zapply.jobs/l/d/greenhouse-roblox-8430269?s=gh-new-grad-jobs-2027) |
+| 7.5 | Roblox | \[2027\] Security Software Engineer, Early Career | Software Engineering | San Mateo, CA, United States | Dec 15 | [Apply](https://zapply.jobs/l/d/greenhouse-roblox-8431693?s=gh-new-grad-jobs-2027) |
+| 7.5 | ManTech | Associate Software Engineer | Software Engineering | Fort Meade, MD | Dec 15 | [Apply](https://mantech.avature.net/en_US/careers/JobDetail/67589) |
+| 7.5 | Roblox | Software Engineer – Early Career | Software Engineering | San Mateo, CA | Dec 15 | [Apply](https://careers.roblox.com/jobs/8435831?gh_jid=8435831) |
+| 7.5 | Roblox | Frontend Software Engineer – Early Career | Software Engineering | San Mateo, CA | Dec 15 | [Apply](https://careers.roblox.com/jobs/8430269?gh_jid=8430269) |
+| 7.5 | L3Harris Technologies | Associate Software Engineer New Grad | Software Engineering | Salt Lake City, UT | Dec 15 | [Apply](https://jobs.l3harris.com/job/Salt-Lake-City-Associate,-Software-Engineer-UT-84116/1458805500/?ats=successfactors) |
+| 7.5 | RFA Engineering | Entry Level Software Engineer | Software Engineering | Dubuque, IA | Dec 15 | [Apply](https://recruiting2.ultipro.com/RFA1000RFAE/JobBoard/c6360fd1-bd6a-45b8-984f-6d7b65050c8b/OpportunityDetail?opportunityId=209c7b7f-cd94-47ce-854c-e9be9df91db1) |
+| 7.5 | RFA Engineering | Application Software Engineer 1 | Software Engineering | Eden Prairie, MN | Dec 15 | [Apply](https://recruiting2.ultipro.com/RFA1000RFAE/JobBoard/c6360fd1-bd6a-45b8-984f-6d7b65050c8b/OpportunityDetail?opportunityId=2b5688b9-4ce8-4da8-9909-5a8c783c9d03) |
+| 7.5 | MiniMed | Software Engineer 1 - Mobile Apps | Software Engineering | San Diego, CA | Dec 15 | [Apply](https://mdtkangaroo.wd108.myworkdayjobs.com/MiniMedCareers/job/San-Diego-California-United-States-of-America/Software-Engineer-I---Mobile-Apps_R-802737) |
+| 7.5 | Nordson | Software Engineer 1 | Software Engineering | Carlsbad, CA | Dec 15 | [Apply](https://nordsonhcm.wd501.myworkdayjobs.com/nordsoncareers/job/USA---California---Carlsbad/Software-Engineer-I_REQ54101) |
+| 7.5 | Tandem Diabetes Care | Embedded Software Engineer 1 | Software Engineering | United States | Dec 15 | [Apply](https://tandemdiabetes.wd12.myworkdayjobs.com/tandemdiabetes/job/California---High-Bluff/Embedded-Software-Engineer-I_JR101820-1) |
+| 7 | Lockheed Martin | Forge A/AI Machine Learning Engineering | ML / Data Science | Chelmsford, MA | Dec 15 | [Apply](https://zapply.jobs/l/d/eightfold-lockheedmartin-996478495387?s=gh-new-grad-jobs-2027) |
