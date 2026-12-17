@@ -1,19 +1,26 @@
-# New matches — 2026-12-16
+# New matches — 2026-12-17
 
-13 new postings (scanned 10671 listings).
+20 new postings (scanned 10795 listings).
 
 | Fit | Company | Title | Family | Location | Posted | Link |
 |---|---|---|---|---|---|---|
-| 10 | StoneX | Associate - Applied AI & Data Analytics | Applied AI / FDE | Birmingham, AL | Dec 16 | [Apply](https://careers-stonex.icims.com/jobs/18188/associate%2c-applied-ai-%26-data-analytics/job) |
-| 9.5 | University of Texas at Austin | Junior Security Analyst | Security / D&R | PICKLE RESEARCH | Dec 16 | [Apply](https://zapply.jobs/l/d/workday-utaustin-utstaff-R_00050413?s=gh-new-grad-jobs-2027) |
-| 9.5 | Boeing | Mission Operations Engineer (Entry-Level or Associate) - Millennium Space Systems | Trading Ops | USA - El Segundo, CA | Dec 16 | [Apply](https://zapply.jobs/l/d/workday-boeing-external-careers-JR2026531340?s=gh-new-grad-jobs-2027) |
-| 9.5 | Trimble | AI Agentic Software Engineer | Applied AI / FDE | Westminster, CO | Dec 16 | [Apply](https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---CO-Westminster/AI-Agentic-Software-Engineer_R57806) |
-| 9.0 | Quora | Software Engineer New Grad, Machine Learning Platform - Quora (Remote) | ML / Data Science | Remote - Multiple Locations | Dec 16 | [Apply](https://zapply.jobs/l/d/ashby-quora-cf34f80e-fe5c-454d-bc9a-4c59993ffda0?s=gh-new-grad-jobs-2027) |
-| 8.5 | Roblox | 2027 Machine Learning Engineer - Early Career | ML / Data Science | San Mateo, CA | Dec 16 | [Apply](https://careers.roblox.com/jobs/8486186?gh_jid=8486186) |
-| 8.5 | Lockheed Martin | Data Scientist Asc - Early Career | ML / Data Science | Fort Worth, TX | Dec 16 | [Apply](https://zapply.jobs/l/d/eightfold-lockheedmartin-996477990513?s=gh-new-grad-jobs-2027) |
-| 8 | ABB | Production Engineering Technician - 3rd shift | Trading Ops | Pinetops, North Carolina,... | Dec 16 | [Apply](https://zapply.jobs/l/d/workday-abb-external-career-page-JR00052188?s=gh-new-grad-jobs-2027) |
-| 8 | ABB | Production Engineering Technician - 2nd shift | Trading Ops | Pinetops, North Carolina,... | Dec 16 | [Apply](https://zapply.jobs/l/d/workday-abb-external-career-page-JR00052187?s=gh-new-grad-jobs-2027) |
-| 7.5 | Red Arch Solutions | Junior Cloud Software Engineer | Software Engineering | Laurel, MD | Dec 16 | [Apply](https://redarchsolutions.applytojob.com/apply/X7PoG03C5V/Jr-Cloud-Software-Engineer) |
-| 7.5 | JPMorgan Chase | Consumer and Community Banking - United States - Software Engineers - 2027 ReEntry Program | Software Engineering | New York, NY, United States | Dec 16 | [Apply](https://zapply.jobs/l/d/oracle-jpmorgan-chase-210817924?s=gh-new-grad-jobs-2027) |
-| 7 | neurohire.ai | AI & ML Engineer | ML / Data Science | Remote in USA | Dec 16 | [Apply](https://apply.workable.com/neurohire-dot-a-i/j/05C3F4EF3F/apply) |
-| 7 | Booz Allen | Data Scientist | ML / Data Science | Annapolis Junction, MD, Fort Meade, MD | Dec 14 | [Apply](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Fort-Meade-MD/Data-Scientist_R0255287) |
+| 10 | Red Hawk Technologies | AI Engineer Entry Level | Applied AI / FDE | Remote in USA | Dec 16 | [Apply](https://redhawktechnologies.applytojob.com/apply/uZB7hQfY5F/AI-Engineer-Entry-Level) |
+| 9 | 1X | Applied Researcher - Applied AI | Applied AI / FDE | San Carlos, CA | Dec 16 | [Apply](https://zapply.jobs/l/d/ashby-1x-0ac33259-1b12-447c-95a3-d2d0c6b1a996?s=gh-new-grad-jobs-2027) |
+| 9 | NVIDIA | Research Scientist - LLM and Foundation Model | Applied AI / FDE | Santa Clara, CA, Westford, MA, United St | Dec 16 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Scientist--LLM-and-Foundation-Model---PhD-New-College-Grad-2027_JR2031505) |
+| 8.5 | Salesforce | Software Engineering SMTS – Site Reliability Engineering (Data Infrastructure) | Trading Ops | California - San Francisco | Dec 17 | [Apply](https://zapply.jobs/l/d/workday-salesforce-external-career-site-JR363304?s=gh-new-grad-jobs-2027) |
+| 8.5 | Booz Allen Hamilton | Data Scientist, Junior | ML / Data Science | Arlington, VA | Dec 16 | [Apply](https://zapply.jobs/l/d/workday-bah-bah-jobs-R0255451?s=gh-new-grad-jobs-2027) |
+| 8 | Citi | Trading Assistant - Mortgage Trading | Trading Ops | New York New York United States | Dec 17 | [Apply](https://zapply.jobs/l/d/workday-citi-2-261014363?s=gh-new-grad-jobs-2027) |
+| 8 | CACI | Cybersecurity Technical Writer / Editor | Security / D&R | Remote | Dec 17 | [Apply](https://zapply.jobs/l/d/workday-caci-external-336256?s=gh-new-grad-jobs-2027) |
+| 8 | Lockheed Martin | Cyber Systems Security Engineering - E2 | Security / D&R | Orlando, FL | Dec 17 | [Apply](https://zapply.jobs/l/d/eightfold-lockheedmartin-996478506866?s=gh-new-grad-jobs-2027) |
+| 7.5 | Guidehouse | Consumer Transaction Monitoring Investigator | Fraud / Surveillance | TX, San Antonio | Dec 17 | [Apply](https://zapply.jobs/l/d/workday-guidehouse-external-47645?s=gh-new-grad-jobs-2027) |
+| 7.5 | Lockheed Martin | Software Engineer Associate- Early Career | Software Engineering | Owego, NY | Dec 17 | [Apply](https://zapply.jobs/l/d/eightfold-lockheedmartin-996478597866?s=gh-new-grad-jobs-2027) |
+| 7.5 | Symbotic | New Grad- Software Engineer, Integrated Testing | Software Engineering | USA Wilmington, MA - ITC | Dec 17 | [Apply](https://zapply.jobs/l/d/workday-symbotic-symbotic-R8497?s=gh-new-grad-jobs-2027) |
+| 7.5 | McDonald's | Software Engineer 1 | Software Engineering | Chicago, IL | Dec 16 | [Apply](https://jobs.mcdonalds.com/job/Chicago-Software-Engineer-I-IL-60607/1459354800/?ats=successfactors) |
+| 7.5 | Medtronic | Software Development Engineer I in Test (SDET)- Onsite | Software Engineering | Fridley, Minnesota, United... | Dec 16 | [Apply](https://zapply.jobs/l/d/workday-medtronic-medtroniccareers-R83967?s=gh-new-grad-jobs-2027) |
+| 7.5 | Goldman Sachs | GBM - Public Dept-New York-Associate-Software Engineering | Software Engineering | New York, NY, United States | Dec 16 | [Apply](https://zapply.jobs/l/d/oracle-goldman-sachs-191547?s=gh-new-grad-jobs-2027) |
+| 7.5 | Northrop Grumman | Associate Software Engineer/Software Engineer | Software Engineering | Manhattan Beach, CA | Dec 16 | [Apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Manhattan-Beach/Associate-Software-Engineer-Software-Engineer---Manhattan-Beach-CA--AHT-_R10264670) |
+| 7 | Apple | AI/ML Resident - Machine Learning Research | ML / Data Science | SF | Dec 17 | [Apply](https://jobs.apple.com/en-us/details/200700410) |
+| 7 | Apple | AI and Machine Learning Resident - Siri Speech | ML / Data Science | Cupertino, CA | Dec 17 | [Apply](https://jobs.apple.com/en-us/details/200700430) |
+| 7 | Genentech | Machine Learning Scientist - Frontier Research, AI for Drug Discovery | ML / Data Science | NYC | Dec 17 | [Apply](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/Machine-Learning-Scientist--Frontier-Research--AI-for-Drug-Discovery_202612-132458) |
+| 7 | Apple | AIML Resident - Machine Learning Research | ML / Data Science | San Francisco | Dec 16 | [Apply](https://zapply.jobs/l/d/apple-200700410?s=gh-new-grad-jobs-2027) |
+| 7 | Apple | AIML Resident - Human Centered Machine Learning | ML / Data Science | Pittsburgh | Dec 16 | [Apply](https://zapply.jobs/l/d/apple-200700397?s=gh-new-grad-jobs-2027) |
