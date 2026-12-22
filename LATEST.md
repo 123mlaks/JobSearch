@@ -1,17 +1,21 @@
-# New matches — 2026-12-21
+# New matches — 2026-12-22
 
-11 new postings (scanned 10831 listings).
+9 new postings (scanned 7202 listings).
 
 | Fit | Company | Title | Family | Location | Posted | Link |
 |---|---|---|---|---|---|---|
-| 10 | Weekday AI | Associate Forward Deployed Engineer | Applied AI / FDE | Remote in USA | Dec 21 | [Apply](https://apply.workable.com/weekday-1/j/F7299B70B0/apply) |
-| 9.0 | USAA | Quantitative Risk Analyst I – Stress Testing and Scenario Design | Fraud / Surveillance | San Antonio | Dec 21 | [Apply](https://usaa.wd1.myworkdayjobs.com/USAAJOBSWD/job/San-Antonio-Home-Office-I/Quantitative-Risk-Analyst-I---Stress-Testing-and-Scenario-Design_R0123236?utm_source=zapply) |
-| 8 | ABB | Digital - Cyber Security Consultant | Security / D&R | Houston, Texas, United States... | Dec 21 | [Apply](https://abb.wd3.myworkdayjobs.com/external_career_page/job/Houston-Texas-United-States-of-America/Digital---Cyber-Security-Consultant_JR00057112-1?utm_source=zapply) |
-| 8 | Prudential Financial | Specialist, Attack Surface Management - Vulnerability Management | Security / D&R | Newark, NJ, USA | Dec 21 | [Apply](https://pru.wd5.myworkdayjobs.com/Careers/job/Newark-NJ-USA/Specialist--Attack-Surface-Management---Vulnerability-Management_R-125619?utm_source=zapply) |
-| 7.5 | Tastylive | Junior Software Engineer | Software Engineering | Chicago, IL | Dec 21 | [Apply](https://job-boards.greenhouse.io/tastylive/jobs/6303684004) |
-| 7.5 | tastytrade | Junior Software Engineer | Software Engineering | Chicago, IL | Dec 21 | [Apply](https://job-boards.greenhouse.io/tastytrade/jobs/6303681004) |
-| 7.5 | RTX | Software Engineer New Grad (Onsite) | Software Engineering | MD-ANNAPOLIS | Dec 21 | [Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MD-ANNAPOLIS-906--2551-Riva-Rd--BLDG-906/Software-Engineer-New-Grad--Onsite-_01894343?utm_source=zapply) |
-| 7.5 | ION Group | Software Developer - 2027 Leadership Development Program | Software Engineering | Uniondale, NY | Dec 21 | [Apply](https://jobs.lever.co/ion/50fd812c-dded-459b-925a-d10c7eeb0a98/apply) |
-| 7.5 | SAIC | Junior Software Engineer | Software Engineering | Reston, VA, United States | Dec 21 | [Apply](https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2620148?utm_source=zapply) |
-| 7.5 | RTX | Software Engineer New Grad | Software Engineering | Annapolis, MD | Dec 21 | [Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MD-ANNAPOLIS-906--2551-Riva-Rd--BLDG-906/Software-Engineer-New-Grad--Onsite-_01894343) |
-| 7.5 | Lockheed Martin | Software Engineer - Early Career | Software Engineering | Littleton, CO | Dec 20 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996477384815?utm_source=zapply) |
+| 9.5 | Leidos | Junior Growth Production Engineer | Trading Ops | Reston, VA | Dec 21 | [Apply](https://leidos.wd5.myworkdayjobs.com/External/job/Reston-VA/Junior-Growth-Production-Engineer_R-00199675) |
+| 8.5 | Lockheed Martin | A/AI Machine Learning Engineering Asc - Early Career | ML / Data Science | Littleton, CO | Dec 21 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996477266627?utm_source=zapply) |
+| 8.5 | Lockheed Martin | A/AI Machine Learning Engineering - Early Career | ML / Data Science | Littleton, CO | Dec 21 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996477304747?utm_source=zapply) |
+| 8 | Lockheed Martin | Classified Cyber Security Stf - E4 | Security / D&R | Moorestown, NJ | Dec 21 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996478516761?utm_source=zapply) |
+| 8 | Lockheed Martin | Classified Cyber Security - E2 | Security / D&R | Liverpool, NY | Dec 21 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996478477876?utm_source=zapply) |
+| 7.5 | Seagate Technology | Embedded Software Engineer – Early Career | Software Engineering | Shakopee, MN, Longmont, CO | Dec 22 | [Apply](https://seagatecareers.com/job/Longmont-Embedded-Software-Engineer-(Bachelor's-Level,-Early-Career)-CO-80501/1437750000/?ats=successfactors) |
+| 7.5 | NVIDIA | System Software Engineer - New College Grad 2027 | Software Engineering | US, CA, Santa Clara | Dec 21 | [Apply](https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/System-Software-Engineer---New-College-Grad-2027_JR2031573?utm_source=zapply) |
+| 7.5 | The Travelers Companies | Software Engineer I - Personal Insurance | Software Engineering | GA Atlanta | Dec 21 | [Apply](https://travelers.wd5.myworkdayjobs.com/External/job/GA---Atlanta/Software-Engineer-I---Personal-Insurance_R-54117-1?utm_source=zapply) |
+| 7.5 | NVIDIA | System Software Engineer New Grad | Software Engineering | United States | Dec 21 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/System-Software-Engineer---New-College-Grad-2027_JR2031573) |
+
+<details><summary>Sources that failed today</summary>
+
+- spacex: ReadTimeout
+
+</details>
