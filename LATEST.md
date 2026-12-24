@@ -1,24 +1,30 @@
-# New matches — 2026-12-23
+# New matches — 2026-12-24
 
-18 new postings (scanned 10823 listings).
+24 new postings (scanned 10819 listings).
 
 | Fit | Company | Title | Family | Location | Posted | Link |
 |---|---|---|---|---|---|---|
-| 10 | Aflac | IT Data Engineer 1 - AI/LLM | Applied AI / FDE | Remote in USA, United States | Dec 23 | [Apply](https://careers.aflac.com/job/IT-Data-Engineer-I-(AILLM's)-GA-31999/1459299500/?ats=successfactors) |
-| 9 | Allstate | Direct Sales Agent Specialist (2951) | Applied AI / FDE | Deland 2951 Ngr | Dec 23 | [Apply](https://allstate.wd5.myworkdayjobs.com/allstate_careers/job/Deland-2951-Ngr/Direct-Sales-Agent-Specialist--2951-_R38166?utm_source=zapply) |
-| 9 | Kin | Revenue Operations Analyst - AI Agents | Applied AI / FDE | St. Petersburg, FL | Dec 19 | [Apply](https://jobs.ashbyhq.com/kin/f3ee1362-49aa-4edb-a99a-a9efb7bcdfbc) |
-| 9 | Ironsite | Forward Deployed Engineer - Hardware | Applied AI / FDE | SF | Dec 11 | [Apply](https://jobs.ashbyhq.com/ironsite/f02e8191-5d15-4a38-a9eb-d3e764a366c9/application?embed=true) |
-| 9 | Google | Technical Solutions Consultant, Global Security Systems and Technology Applied Data and AI Solutions | AI Security | United States | ? | [Apply](https://www.google.com/about/careers/applications/jobs/results/99527481484026566?utm_source=zapply) |
-| 8 | Agile Defense | Cybersecurity, Risk & Compliance - Future Opportunities | Security / D&R | Tampa, FL | Dec 23 | [Apply](https://jobs.lever.co/agile-defense/31060ff3-2081-4f4a-8d2e-c2dfba142283?utm_source=zapply) |
-| 8 | Booz Allen Hamilton | Information Security Risk Specialist | Security / D&R | Hampton, VA | Dec 22 | [Apply](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Hampton-VA/Information-Security-Risk-Specialist_R0255799?utm_source=zapply) |
-| 7.5 | Tangram Flex | Software Engineer 1 | Software Engineering | Dayton, OH | Dec 22 | [Apply](https://tangramflex.bamboohr.com/careers/157/) |
-| 7.5 | Amazon | Software Engineer Early Career - AWS Data Services | Software Engineering | Boston, MA, Seattle, WA, Austin, TX, Arl | Dec 22 | [Apply](https://amazon.jobs/en/jobs/10636036/software-development-engineer-aws-data-services-early-career-2027-us) |
-| 7.5 | Lockheed Martin | Software Engineer- Early Career | Software Engineering | Manassas, VA | Dec 22 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996477872765?utm_source=zapply) |
-| 7.5 | NVIDIA | Software Engineer, Full Stack - New College Grad 2027 | Software Engineering | US, CA, Santa Clara | Dec 22 | [Apply](https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Software-Engineer--Full-Stack---New-College-Grad-2027_JR2031572?utm_source=zapply) |
-| 7.5 | Amazon | Software Development Engineer, AWS Data Services, Early Career - 2027 (US) | Software Engineering | Seattle, WA | Dec 22 | [Apply](https://www.amazon.jobs/en/jobs/10636036/software-development-engineer-aws-data-services-early-career-2027-us?utm_source=zapply) |
-| 7.5 | PNC Financial Services | Software Engineer Associate - Multiple Teams | Software Engineering | Pittsburgh, PA | Dec 22 | [Apply](https://pnc.wd5.myworkdayjobs.com/External/job/PA---Pittsburgh-15222/Software-Engineer-Associate--Python--APIs--OCP-Kubernetes--Nvidia-GPUs-_R244868) |
-| 7.5 | Cast & Crew | Junior Software Engineer | Software Engineering | California | Dec 22 | [Apply](https://castandcrew.wd503.myworkdayjobs.com/CastandCrew/job/California/Junior-Software-Engineer_JR100785-1) |
-| 7.5 | NVIDIA | Software Engineer New Grad - Full Stack | Software Engineering | United States | Dec 22 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Software-Engineer--Full-Stack---New-College-Grad-2027_JR2031572) |
-| 7.5 | Dow Chemical Company | Associate Software Engineer | Software Engineering | Houston, TX, Midland, MI | Dec 22 | [Apply](https://dow.wd1.myworkdayjobs.com/ExternalCareers/job/Midland-MI-USA/Associate-Software-Engineer_R2069479) |
-| 7.5 | Immersion Consulting | Analyst – Junior Software Engineer | Software Engineering | Annapolis, MD | Dec 16 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4738154) |
-| 7 | Lockheed Martin | A/AI Machine Learning Engineering - E2 | ML / Data Science | Sunnyvale, CA | Dec 22 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996478460101?utm_source=zapply) |
+| 10 | Databricks | AI Forward Deployed Engineer New Grad | Applied AI / FDE | SF, NYC | Dec 23 | [Apply](https://boards.greenhouse.io/embed/job_app?token=8975456002) |
+| 9.5 | Frost | Software Engineer 1 - Financial Crimes | Fraud / Surveillance | Houston, TX, Austin, TX, Dallas, TX, San | Dec 23 | [Apply](https://frostbank.wd5.myworkdayjobs.com/External/job/San-Antonio-TX---One-Frost/Software-Engineer-I---Financial-Crimes_R262568) |
+| 9 | Lilac Solutions | Applied AI Engineer | Applied AI / FDE | Berkeley, CA | Dec 24 | [Apply](https://ats.rippling.com/lilac-solutions/jobs/818033be-b363-4a68-ba6a-701dba8b5c56) |
+| 9 | Axos Bank | AI Engineer | Applied AI / FDE | Irvine, CA, San Diego, CA | Dec 23 | [Apply](https://axos.wd5.myworkdayjobs.com/Axos/job/HQ---San-Diego-CA/AI-Engineer_JR6032-1) |
+| 9 | Axos Bank | AI Engineer | Applied AI / FDE | Centennial, CO, Omaha, NE | Dec 23 | [Apply](https://axos.wd5.myworkdayjobs.com/Axos/job/Omaha-NE/AI-Engineer---Securities_JR6035) |
+| 8.5 | Q2 | Software Engineer - Fraud Detection | Security / D&R | Cary, NC | Dec 24 | [Apply](https://q2ebanking.wd5.myworkdayjobs.com/Q2/job/Cary-North-Carolina/Software-Engineer---Fraud-Detection_REQ-13161) |
+| 8.5 | National Interstate Insurance | Associate Data Scientist - 2027 Graduate Development Program | ML / Data Science | Richfield, OH | Dec 23 | [Apply](https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Richfield-OH-USA/Associate-Data-Scientist---2027-Graduate-Development-Program_R10019-1?utm_source=zapply) |
+| 8.5 | Cognitiv | Machine Learning Engineer New Grad - Features | ML / Data Science | San Mateo, CA | Dec 23 | [Apply](https://job-boards.greenhouse.io/cognitiv/jobs/4567394009) |
+| 8.5 | Great American Insurance Company | Associate Data Scientist - Graduate Development Program | ML / Data Science | Richfield, OH | Dec 23 | [Apply](https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Richfield-OH-USA/Associate-Data-Scientist---2027-Graduate-Development-Program_R10019-1) |
+| 8.5 | National Interstate Insurance | Associate Data Scientist - Graduate Development Program | ML / Data Science | Richfield, OH | Dec 23 | [Apply](https://gaig.wd1.myworkdayjobs.com/National_Interstate_External/job/Richfield-OH-USA/Associate-Data-Scientist---2027-Graduate-Development-Program_R10019) |
+| 8.5 | Blackstone | BXCI ICS Associate | OT / ICS Security | New York | ? | [Apply](https://blackstone.wd1.myworkdayjobs.com/bx_external_site/job/New-York/BXCI-ICS-Associate_45454?utm_source=zapply) |
+| 8 | Booz Allen Hamilton | Information Security Risk Specialist | Security / D&R | O'Fallon, IL | Dec 23 | [Apply](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/OFallon-IL/Information-Security-Risk-Specialist_R0255907-1?utm_source=zapply) |
+| 8 | Vertiv | Attorney, Cybersecurity Governance, Risk & Compliance | Security / D&R | Westerville, OH, United States | Dec 23 | [Apply](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20293569?utm_source=zapply) |
+| 7.5 | Axon | Full Stack Software Engineer I, Partner Portal & Admin | Software Engineering | New York- | Dec 24 | [Apply](https://job-boards.greenhouse.io/axon/jobs/8242783003?utm_source=zapply) |
+| 7.5 | General Dynamics Information Technology | Software Engineer Junior | Software Engineering | Tampa, FL | Dec 24 | [Apply](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-FL-Tampa/Software-Engineer-Jr_RQ234379-1) |
+| 7.5 | Soleo Health | Junior Software Engineer | Software Engineering | Chesterfield, MO | Dec 23 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4754796) |
+| 7.5 | Axon | Full Stack Software Engineer I, Marketplace | Software Engineering | New York- | Dec 23 | [Apply](https://job-boards.greenhouse.io/axon/jobs/8242781003?utm_source=zapply) |
+| 7.5 | Lockheed Martin | Software Engineer - Early Career | Software Engineering | King of Prussia, PA | Dec 23 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996478132136?utm_source=zapply) |
+| 7.5 | GreatAmerica Financial Services | Software Engineer 1 | Software Engineering | Cedar Rapids, IA | Dec 23 | [Apply](https://greatamerica.wd12.myworkdayjobs.com/en-US/greatamericacareers/job/Cedar-Rapids-IA/Software-Engineer-I_JR1279-1) |
+| 7.5 | Genuine Parts Company | Software Engineer 1 | Software Engineering | Birmingham, AL | Dec 23 | [Apply](https://genpt.wd1.myworkdayjobs.com/Careers/job/Birmingham-AL-USA/Software-Engineer-I_R26_0000041860) |
+| 7.5 | Boom Supersonic | Software Engineer (Early Career, Exceptional Talent) | Software Engineering | Denver, CO | ? | [Apply](https://ats.rippling.com/boom-supersonic/jobs/a6ea239b-70a4-4d72-b7d8-3ab1312568dc?utm_source=zapply) |
+| 7 | RenaissanceRe | Analyst - Data Scientist / Sovereign and Geopolitical Risk | ML / Data Science | New York City, NY | Dec 23 | [Apply](https://renre.wd503.myworkdayjobs.com/en-US/renaissancere_careers/job/New-York/Analyst--Data-Scientist---Sovereign-and-Geopolitical-Risk_JR3859) |
+| 7 | Dulo | AI/ML Engineer | ML / Data Science | SF | Dec 16 | [Apply](https://jobs.ashbyhq.com/dulo-technologies/7fdbbb66-e55d-4dce-855f-bc62398dc003/application?embed=true) |
+| 7 | Blackstone | BXCI - ICS, Product (Insurance) | OT / ICS Security | New York | ? | [Apply](https://blackstone.wd1.myworkdayjobs.com/bx_external_site/job/New-York/BXCI---ICS--Product--Insurance-_45609?utm_source=zapply) |
