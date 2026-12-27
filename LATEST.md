@@ -1,45 +1,14 @@
-# New matches — 2026-12-26
+# New matches — 2026-12-27
 
-39 new postings (scanned 11014 listings).
+8 new postings (scanned 10929 listings).
 
 | Fit | Company | Title | Family | Location | Posted | Link |
 |---|---|---|---|---|---|---|
-| 10 | Red Cat Holdings | Junior Autonomy and Applied AI Software Engineer | Applied AI / FDE | Fort Pierce, FL | Dec 16 | [Apply](https://www.paycomonline.net/v4/ats/web.php/portal/df82f4fec533913ce59d380dc7829351/jobs/441464) |
-| 9 | TSMC | AI Forward Deployed Engineer | Applied AI / FDE | Phoenix, AZ | Dec 26 | [Apply](https://ro.careers.tsmc.com/job/Phoenix-AI-Forward-Deployed-Engineer-AZ-85083/1367547866/?ats=successfactors) |
-| 9 | Minth Group | AI Engineer - Embedded Enablement & Agentic AI | Applied AI / FDE | Wixom, MI | Dec 25 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=fad4e2be-b8f0-4485-a534-2f571cc6d0cd&jobId=9202134238106_7&requisitionId=9202134238106_7) |
-| 9.0 | Donald Danforth Plant Science Center | Data Scientist 1 - Research Software Developer | ML / Data Science | St. Louis, MO | Dec 21 | [Apply](https://www.paycomonline.net/v4/ats/web.php/portal/0386834d209cd1ea462a147f53a126ff/jobs/441996) |
-| 9 | Rush University System for Health | Forward Deployed Engineer - AI & Healthcare Technology | Applied AI / FDE | Chicago, IL | Dec 18 | [Apply](https://rush.wd501.myworkdayjobs.com/JoinRush/job/Chicago-Triangle-Office-Building-TOB/Forward-Deployed-Engineer_27108-1) |
-| 9 | iManage | Applied AI Engineer | Applied AI / FDE | Chicago, IL | Dec 15 | [Apply](https://job-boards.greenhouse.io/imanage/jobs/4551677009) |
-| 8.5 | Lockheed Martin | Artificial Intelligence Machine Learning Engineering – Early Career - Space | ML / Data Science | Littleton, CO | Dec 25 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996477304747) |
-| 8.5 | Lockheed Martin | Machine Learning Engineer Associate – Early Career - Space | ML / Data Science | Littleton, CO | Dec 25 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996477266627) |
-| 8.5 | VSolvit | Data Scientist 1-Financial & Time Series Forecasting | ML / Data Science | Norco, CA | Dec 25 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=267cfc8f-e6d3-499b-8a38-c6abe8ee3d82&jobId=9206740623670_1&requisitionId=9206740623670_1) |
-| 8 | SAIC | Cybersecurity Specialist | Security / D&R | Quantico, VA, United States | Dec 23 | [Apply](https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2620234?utm_source=zapply) |
-| 8 | Microsoft | Cyber Security Threat Hunter - Incident Response | Security / D&R | United States | Dec 19 | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557138979?utm_source=zapply) |
-| 8 | Microsoft | Cybersecurity Threat Hunter - Linux Incident Response | Security / D&R | United States | Dec 19 | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557130810?utm_source=zapply) |
-| 7.5 | TetraMem | Software Engineer 1 - Compiler & Runtime | Software Engineering | San Jose, CA | Dec 26 | [Apply](https://tetramem.clearcompany.com/careers/jobs/2ac445de-b548-2ace-bb64-1a009f82507c/apply) |
-| 7.5 | Identity Digital | Software Engineer 1 | Software Engineering | Bellevue, WA | Dec 26 | [Apply](https://identitydigital.clearcompany.com/careers/jobs/b410da75-22f3-5baa-5886-bd988ddfcf82/apply) |
-| 7.5 | Auria | Junior Software Developer | Software Engineering | Colorado Springs, CO, Reston, VA | Dec 26 | [Apply](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a78826058e20ec40158e56e507a02b2&id=8a78839fa2397dff01a29e2dc0e438ef) |
-| 7.5 | SEACORP | Software Engineer 1 - 4, Tactical Navigation Systems | Software Engineering | Norfolk, VA | Dec 26 | [Apply](https://seacorp.csod.com/ux/ats/careersite/5/requisition/1775/application?c=seacorp) |
-| 7.5 | SEACORP | Software Engineer 1 - Combat Systems Development - Combat Systems Development | Software Engineering | Middletown, RI | Dec 26 | [Apply](https://seacorp.csod.com/ux/ats/careersite/5/requisition/1963/application?c=seacorp) |
-| 7.5 | SEACORP | Software Engineer 1 | Software Engineering | Newport, RI | Dec 26 | [Apply](https://seacorp.csod.com/ux/ats/careersite/5/requisition/1935/application?c=seacorp) |
-| 7.5 | Huntington Ingalls Industries | Early Career Software Engineer | Software Engineering | Annapolis Junction, MD | Dec 26 | [Apply](https://jobs.hii-tsd.com/job/Annapolis-Junction,-MD-Early-Career-Software-Engineer-30877-Mary/1444226200/?ats=successfactors) |
-| 7.5 | Huntington Ingalls Industries | Associate Software Engineer | Software Engineering | Columbia, MD | Dec 26 | [Apply](https://jobs.hii-tsd.com/job/Columbia,-MD-Software-Engineer,-Associate-(Engineer-Software-1)-31585-Mary/1460423800/?ats=successfactors) |
-| 7.5 | Quevera | Junior Software Engineer | Software Engineering | Odenton, MD | Dec 26 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6c0f07f7-5d5e-40a8-8e01-433d1c743d19&jobId=9205256829872_72&requisitionId=9205256829872_72) |
-| 7.5 | Fairwinds Technologies | Entry Level Front End Software Engineer | Software Engineering | Middletown, DE, Aberdeen Proving Ground, | Dec 26 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=1b9312ef-f8ad-43d2-926b-12997288c359&jobId=9201569063758_1&requisitionId=9201569063758_1) |
-| 7.5 | Britebound | Junior Software Engineer | Software Engineering | Boston, MA | Dec 25 | [Apply](https://recruiting.ultipro.com/mas1013mhe/JobBoard/f6cd4db5-9f3a-41cd-ae27-64d67f74f069/OpportunityDetail?opportunityId=e9e6e33c-267e-461e-b3b3-5617c9ae8627) |
-| 7.5 | Lockheed Martin | Early Career Software Engineer - F35 Displays Applications | Software Engineering | Fort Worth, TX | Dec 25 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996476225665) |
-| 7.5 | Lockheed Martin | Embedded Software Engineer Associate | Software Engineering | Grand Prairie, TX | Dec 25 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996478151819) |
-| 7.5 | Lockheed Martin | Software Engineer – Early Career - Space | Software Engineering | Huntsville, AL | Dec 25 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996477413305) |
-| 7.5 | Lockheed Martin | Software Engineer Associate - RMS Core | Software Engineering | Owego, NY | Dec 25 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996478597866) |
-| 7.5 | Lockheed Martin | Software Engineer – Early Career - Space | Software Engineering | Littleton, CO | Dec 25 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996477384815) |
-| 7.5 | Oceaneering | Software Engineer 1 | Software Engineering | Hanover, MD | Dec 25 | [Apply](https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobs/job/11710) |
-| 7.5 | Spatial Front | Associate Software Developer | Software Engineering | Arlington County, Arlington, VA | Dec 25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4717504) |
-| 7.5 | VSolvit | Junior Software Developer - C++ | Software Engineering | Norco, CA | Dec 25 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=267cfc8f-e6d3-499b-8a38-c6abe8ee3d82&jobId=9206357871975_1&requisitionId=9206357871975_1) |
-| 7.5 | PlanetiQ | Entry-Level Full-Stack Software Engineer | Software Engineering | Golden, CO | Dec 25 | [Apply](https://planetiq.breezy.hr/p/5df2cc644ea5/apply) |
-| 7.5 | PlanetiQ | Entry-Level Embedded Software Engineer | Software Engineering | Golden, CO | Dec 25 | [Apply](https://planetiq.breezy.hr/p/b6db8f4ee7dd/apply) |
-| 7.5 | Southern Farm Bureau Casualty Insurance Company | Software Developer Associate | Software Engineering | Cayce, SC, Little Rock, AR, Baton Rouge, | Dec 25 | [Apply](https://recruiting2.ultipro.com/SOU1015SFBCI/JobBoard/25308240-204c-4c57-89bf-9a92df4b9d33/OpportunityDetail?opportunityId=4ce62745-fe0b-4bf5-a030-1d41c0240722) |
-| 7.5 | Southern Farm Bureau Casualty Insurance Company | Software Developer, Associate | Software Engineering | Little Rock, AR, Baton Rouge, LA, Columb | Dec 25 | [Apply](https://recruiting2.ultipro.com/SOU1015SFBCI/JobBoard/25308240-204c-4c57-89bf-9a92df4b9d33/OpportunityDetail?opportunityId=27a95c75-d839-4734-810d-dae09bbb8237) |
-| 7.5 | Engrain | Junior Software Developer | Software Engineering | Greenwood Village, CO | Dec 17 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4733474) |
-| 7 | Sterling Computers | Backend ML Engineer | ML / Data Science | North Sioux City, SD | Dec 25 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=da76a366-c959-4b2c-a12e-7c294e0c1658&jobId=9201451717624_1&requisitionId=9201451717624_1) |
-| 7 | Lockheed Martin | A/AI Machine Learning Engineer - Enterprise Business Services | ML / Data Science | Fort Worth, TX | Dec 25 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996477966218) |
-| 7 | Lockheed Martin | AI Machine Learning Engineering Asc - Space | ML / Data Science | Littleton, CO | Dec 25 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996477304546) |
+| 10 | OpenBots | Junior AI Engineer | Applied AI / FDE | Sunrise, FL | Dec 27 | [Apply](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d08d19fedb018d6c4443033b30&id=8a7887a8a1f5f44e01a2079a7ebc0454) |
+| 8.5 | Brewer Science | Data Scientist 1, 2, Or 3 | ML / Data Science | Rolla, MO | Dec 26 | [Apply](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8acda110429450380142bb4441fe1efd&id=8a78839fa2397dff01a264f6738f1cb7) |
+| 7.5 | Pioneering Evolution | Junior Software Engineer - .NET/Angular | Software Engineering | Arlington County, Arlington, VA | Dec 27 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6a353f7f-f18f-48ad-ac9e-c2ba710d511c&jobId=9201656471906_1&requisitionId=9201656471906_1) |
+| 7.5 | Lockheed Martin | Software Engineer Early Career - Space | Software Engineering | Sunnyvale, CA | Dec 27 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996477505006) |
+| 7.5 | Lockheed Martin | Software Engineer - Early Career | Software Engineering | Sunnyvale, CA | Dec 27 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996477505006?utm_source=zapply) |
+| 7.5 | Mobility Ideal Health | Software Engineer 1 | Software Engineering | Edison, NJ | Dec 26 | [Apply](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c68dce8d76018dd6f5b0950d78&id=8a7885a89447f94d019450e44ad12073) |
+| 7.5 | BAE Systems | Entry Level Software Engineer | Software Engineering | San Diego, California | Dec 21 | [Apply](https://jobs.baesystems.com/global/en/job/131147BR/Entry-Level-Software-Engineer?utm_source=zapply) |
+| 7 | Point72 | Quantitative Researcher - Machine Learning | ML / Data Science | New York | ? | [Apply](https://boards.greenhouse.io/point72/jobs/7297513002?gh_jid=7297513002&utm_source=zapply) |
